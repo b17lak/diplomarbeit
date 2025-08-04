@@ -170,10 +170,12 @@ export default function HomePage() {
         />
 
         <div className="container max-w-4xl mx-auto text-center space-y-8 relative z-10">
-          <h2 className="text-4xl md:text-5xl font-bold text-white">Bereit für die Zukunft der Getränkeausgabe?</h2>
-          <p className="text-xl text-primary-100 max-w-2xl mx-auto">
-            Entdecken Sie unser innovatives OCTABAR-System und erfahren Sie mehr über unsere modulare Lösung.
-          </p>
+            <h2 className="text-4xl md:text-5xl font-bold text-white">
+              {t("cta.title")}
+            </h2>
+            <p className="text-xl text-primary-100 max-w-2xl mx-auto">
+              {t("cta.description")}
+            </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button
               size="lg"
